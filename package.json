@@ -1,0 +1,41 @@
+{
+  "name": "noquel",
+  "version": "0.1.0",
+  "description": "A SQLite-inspired database without SQL, using direct type-safe function calls",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "noquel-migrate": "./dist/cli/migrate.js"
+  },
+  "scripts": {
+    "build": "bun build ./src/index.ts ./src/cli/migrate.ts --outdir ./dist --target node",
+    "test": "bun test",
+    "migrate": "bun run ./src/cli/migrate.ts"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "database",
+    "sql",
+    "sqlite",
+    "typescript",
+    "bun"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "bun-types": "latest",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "consola": "^3.4.2",
+    "lru-cache": "^10.0.0"
+  }
+}

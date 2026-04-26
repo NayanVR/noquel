@@ -1,0 +1,12 @@
+{
+  "currentVersion": "20250605123727",
+  "versions": {
+    "20250605123727": {
+      "version": "20250605123727",
+      "timestamp": 1749127047270,
+      "description": "Schema migration",
+      "previousVersion": null,
+      "hash": "ba64995af1ad2f3c74a6568024d71717745aa793a90868912fe1bd7a5b74de42"
+    }
+  }
+}
